@@ -11,7 +11,8 @@ Desired features:
 *    Enter scores directly on the field using Ipad or phones
 *    Publish results directly to website
 *    Create throwing events
-*    Store tournament stats in single file   
+*    Store tournament stats in single file  
+*    Export pdfs either as single or indvidual files
 
 To do:
 *    Design GUI and create mockup

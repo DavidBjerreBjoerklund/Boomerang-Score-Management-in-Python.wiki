@@ -6,13 +6,13 @@ Since BoomWare is written in VBA, and dependent on Microsoft Excel. Therefor the
 Everyone is welcome to join.
 
 Desired features:
-   GUI to arrange whole tournament.
-   Manage contestants info, and keep track of payments
-   Enter scores directly on the field using Ipad or phones
-   Publish results directly to website
-   Create throwing events
-   Store tournament stats in single file   
+*    GUI to arrange whole tournament.
+*    Manage contestants info, and keep track of payments
+*    Enter scores directly on the field using Ipad or phones
+*    Publish results directly to website
+*    Create throwing events
+*    Store tournament stats in single file   
 
 To do:
-   Design GUI and create mockup
+*    Design GUI and create mockup
    
